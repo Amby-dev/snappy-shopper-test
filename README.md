@@ -39,7 +39,7 @@ cp .env.example .env
 Install PHP dependencies via Docker.
 
 ```
-docker run --rm -v $(pwd):/opt -w /opt laravelsail/php85-composer:latest composer install
+docker run --rm -v $(pwd):/opt -w /opt laravelsail/php84-composer:latest composer install
 ```
 
 Alias sail command
